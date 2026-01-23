@@ -60,6 +60,27 @@ Exercício sobre normalização de dados usando StandardScaler.
 
 ---
 
+### 4. Pipeline de Classificação de Texto (Spam)
+**Arquivo:** [`exercicios/Pipeline.ipynb`](exercicios/Pipeline.ipynb)
+
+Exercício sobre classificação de texto para detecção de spam usando vetorização TF-IDF e Regressão Logística.
+
+**Conteúdo:**
+- Criação de dataset de frases
+- Vetorização de texto usando TfidfVectorizer
+- Treinamento de modelo de Regressão Logística
+- Predição de novos textos
+- Visualização de matriz de confusão
+
+**Tecnologias:**
+- `sklearn.feature_extraction.text.TfidfVectorizer`
+- `sklearn.linear_model.LogisticRegression`
+- `sklearn.metrics.confusion_matrix`
+- `sklearn.metrics.ConfusionMatrixDisplay`
+- `matplotlib.pyplot`
+
+---
+
 ## 🛠️ Requisitos
 
 - Python 3.x
